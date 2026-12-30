@@ -1,0 +1,1 @@
+const M=require('../models/Resource');exports.list=async(q,s)=>{const f={owner:q.user._id};f.title={ $regex:q.query.q||'',$options:'i' };s.json({items:await M.find(f).sort({createdAt:-1})})};exports.create=async(q,s)=>{const x=await M.create({...q.body,owner:q.user._id});s.status(201).json({item:x})};

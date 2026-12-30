@@ -1,0 +1,1 @@
+const m=require('mongoose');module.exports=()=>m.connect(process.env.MONGO_URI);

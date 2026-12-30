@@ -1,0 +1,1 @@
+const m=require('mongoose');module.exports=m.model('Resource',new m.Schema({owner:m.Schema.Types.ObjectId,title:{type:String,required:true},description:String,status:{type:String,default:'active'},visibility:{type:String,default:'private'}},{timestamps:true}));
